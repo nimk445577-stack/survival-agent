@@ -1,0 +1,6 @@
+# survival-agent — paper trading simulator
+# Python 3.10+
+# The first version uses only the standard library (sqlite3, dataclasses, math).
+# When you add an LLM decision maker, pin that client here.
+# Broker orders use the Python standard library against Alpaca's HTTP API.
+# Keys are environment variables: APCA_API_KEY_ID and APCA_API_SECRET_KEY.
